@@ -1,0 +1,5 @@
+{
+  "name": "AI Prompt Builder",
+  "description": "An application that helps users refine their rough ideas into clear, professional, goal-oriented prompts for AI models like Gemini, ChatGPT, or Claude.",
+  "requestFramePermissions": []
+}
